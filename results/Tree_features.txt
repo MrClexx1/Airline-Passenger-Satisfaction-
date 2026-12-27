@@ -1,0 +1,14 @@
+Age
+Inflight wifi service
+Gate location
+Online boarding
+Seat comfort
+Inflight entertainment
+Leg room service
+Checkin service
+Inflight service
+Cleanliness
+Arrival Delay in Minutes
+Customer Type_disloyal Customer
+Type of Travel_Personal Travel
+Class_Business

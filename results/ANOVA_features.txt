@@ -1,0 +1,16 @@
+Flight Distance
+Inflight wifi service
+Food and drink
+Online boarding
+Seat comfort
+Inflight entertainment
+On-board service
+Leg room service
+Baggage handling
+Checkin service
+Inflight service
+Cleanliness
+Customer Type_disloyal Customer
+Type of Travel_Personal Travel
+Class_Business
+Class_Eco
