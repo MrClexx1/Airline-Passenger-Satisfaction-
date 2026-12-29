@@ -1,0 +1,81 @@
+﻿SkyMiners   /   FEE308   /   Airline Passenger Satisfaction
+Slayt 1–5   Egemen Şahin     |     Slayt 6–10   Tarık Pampal
+Yalnızca İngilizce paragrafları seslendirin.
+
+01   /   Egemen Şahin   /   A question about the flight   /   ~44 sn
+
+Hello everyone. I’m Egemen Şahin, and my teammate is Tarık Pampal. We are SkyMiners.
+
+Imagine that a passenger rates the seats, the Wi-Fi and the boarding process, but skips the last question. Were they satisfied with the flight?
+
+We wanted to see how well we could predict that missing answer from the rest of the survey. We also wanted to know which passengers our model was most likely to get wrong.
+
+02   /   Egemen Şahin   /   What one survey tells us   /   ~42 sn
+
+We used almost a hundred and thirty thousand passenger surveys from Kaggle. Each row represents one survey.
+
+There are two possible answers. The first is satisfied. The second combines neutral and dissatisfied passengers. Predicting one of these two labels is called binary classification.
+
+We removed the passenger ID and the row number. That left us with twenty-two inputs, including flight distance, cabin class and fourteen service ratings.
+
+03   /   Egemen Şahin   /   Online boarding scores   /   ~41 sn
+
+Look at the bars for three and four. Among passengers who gave online boarding a three, about fourteen percent were satisfied overall. For those who gave it a four, that share rose to about sixty-two percent.
+
+Now look at zero. It may mean the service did not apply. So we kept the original codes and tested whether a decision tree could pick up these sudden changes.
+
+04   /   Egemen Şahin   /   A fair comparison   /   ~45 sn
+
+We set aside twenty percent of the surveys for the final test. We then divided the training data into five parts, keeping the class proportions similar.
+
+Each time, we trained on four parts and checked the model on the fifth. We also filled in missing arrival delays using only the training part.
+
+Our main score was macro F one. It gives both classes equal weight, so the larger group cannot dominate the score.
+
+05   /   Egemen Şahin   /   Choosing the inputs   /   ~44 sn
+
+After we converted categories into numbers, our twenty-two inputs became twenty-four columns. We tested all of them together and also tried two smaller sets.
+
+I used a method called ANOVA. It kept sixteen columns that showed strong differences between the two groups. Tarık used a decision tree to select fourteen columns.
+
+We ran the same five classifiers on each set. Tarık will now explain what changed when we used fewer columns.
+
+06   /   Tarık Pampal   /   Does a smaller set work?   /   ~45 sn
+
+Thanks, Egemen. I’m Tarık Pampal. Here we kept the model the same and changed only the inputs.
+
+Random Forest combines the predictions of many decision trees. We used fifty trees. The full set of columns gave us the highest average validation score, but my fourteen-column set came very close.
+
+The difference was smaller than the variation across the five folds. We chose the full model, although a smaller set could also be useful.
+
+07   /   Tarık Pampal   /   Comparing five classifiers   /   ~46 sn
+
+This time, we kept all twenty-four columns and changed the classifier. For each pair of bars, the left bar shows the average validation score. The right bar shows the final test score. Higher is better.
+
+The dummy model always picked the larger class. Logistic regression did much better, and a single decision tree scored higher still.
+
+Random Forest and Extra Trees were very close. On the same test surveys, Random Forest made twenty-nine fewer mistakes.
+
+08   /   Tarık Pampal   /   What the errors mean   /   ~40 sn
+
+Our chosen model got about ninety-six percent of the test surveys right. But what did the mistakes actually mean?
+
+The model missed seven hundred and thirty-four satisfied passengers. A service team might contact these people even though they were happy.
+
+The opposite happened in three hundred and nineteen cases. The model marked those passengers as satisfied, so the airline might miss someone who needed help.
+
+09   /   Tarık Pampal   /   Differences across cabins   /   ~42 sn
+
+We then checked recall for each cabin. Recall asks a simple question. Among passengers who really were satisfied, how many did our model identify correctly?
+
+In business class, it found about ninety-eight out of every hundred. In economy, it found only seventy-six out of every hundred.
+
+That gap matters. A strong overall score can hide a problem for one group, so we would review the economy cases first.
+
+10   /   Tarık Pampal   /   What the airline can learn   /   ~48 sn
+
+To sum up, Random Forest gave us the best validation score, with Extra Trees close behind. Online boarding and Wi-Fi were the two features the forest used most to separate the groups.
+
+These results give the airline a place to start investigating. They cannot tell us how much satisfaction would change if the airline improved either service.
+
+Before using the model, we would test it on more recent surveys and review the errors in economy. Thank you for listening.

@@ -1,0 +1,23 @@
+﻿SkyMiners    /    FEE308
+Egemen Şahin ve Tarık Pampal
+
+PROJE BAĞLANTILARI
+https://github.com/MrClexx1/Airline-Passenger-Satisfaction-
+https://youtu.be/eLuGqoYBC5w?si=4Yz7iz11nCFb2Kld
+
+1. GitHub
+GitHub klasörünü açın. İçindeki dosyaları ve alt klasörleri ortak deponuzun ana dizinine ekleyin. Önceden var olan dosyaları kontrol etmeden üzerine yazmayın. README_FINAL.md dosyasındaki bağlantıları ve açıklamaları mevcut README.md dosyanıza da ekleyin. Kodlar, sonuçlar, PowerPoint, PDF, sesli MP4 ve YouTube.txt bu klasörde. Egemen ve Tarık kendi kodlarını kendi hesaplarından eklesin. Deponun görünürlüğü Public olmalı. Bu ana arşivi ve ALMS arşivlerini depoya yüklemeyin.
+
+data/raw içindeki iki CSV'den yolcu kimliği ve satır numarası çıkarıldı. Herkese açık veri paylaşımı için Kaggle kullanım koşullarını teyit edin. Paylaşım izni netleşmezse hocanıza veri edinme talimatlarının kabul edilip edilmediğini sorun. Aynı dosyaların eski kopyaları daha önce depoya yüklendiyse kimlik sütunlarını kontrol edin.
+
+2. Bağlantılar
+PDF'nin ilk sayfasındaki iki bağlantıyı gizli pencerede deneyin. YouTube videosunu oturum açmadan oynatabildiğinizi ve depodaki dosyaları görebildiğinizi doğrulayın.
+
+3. ALMS
+ALMS klasöründeki ZIP dosyalarından her biriniz kendi adınızla başlayanı, açıp yeniden paketlemeden kendi ALMS hesabınıza yükleyin. Her ZIP'te ortak rapor ile PowerPoint ve yalnızca o kişiye ait Python ve notebook dosyaları bulunuyor. Veriler ve sonuçlar, notebook'un çalışabilmesi için eklendi. Teslimden önce kendi kodunuzu çalıştırın ve rapordaki görev paylaşımıyla eşleştiğini kontrol edin. Son yükleme saati final günü 23.59.
+
+4. Elden teslim
+GitHub klasöründeki EgemenSahin_23040102036_SkyMiners_FEE308_ProjectReport.pdf dosyasından ekip için bir kopya yazdırın. Final günü ikiniz de ilan edilen sınav saatinde gidip yoklama kâğıdını imzalayın. Ekibin basılı raporunu elden verin. Kodları basmanız gerekmiyor.
+
+5. Kişisel çalışma kopyaları
+Report.docx bağlantıları eklenmiş düzenlenebilir rapordur. Ders için ayrıca resmî bir final rapor şablonu verildiyse düzeni kontrol edin. Prova klasöründeki önceki sessiz video ve konuşma notları yalnızca ekibin kullanımı içindir. Yüklenecek sesli MP4 dosyası GitHub klasöründedir.
