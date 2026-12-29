@@ -1,5 +1,7 @@
 # SkyMiners | FEE308 final study
 
+[Watch the presentation on YouTube](https://youtu.be/eLuGqoYBC5w?si=4Yz7iz11nCFb2Kld) · [Project report](EgemenSahin_23040102036_SkyMiners_FEE308_ProjectReport.pdf) · [PowerPoint slides](EgemenSahin_23040102036_SkyMiners_FEE308_Presentation.pptx) · [MP4 recording](EgemenSahin_23040102036_SkyMiners_FEE308_Presentation.mp4)
+
 Can post-flight ratings distinguish satisfied passengers from neutral or dissatisfied passengers? The full random forest won on mean validation macro F1 (0.95978). It scored 0.95857 on the final holdout. See results/comparison.csv for unrounded scores, times in seconds and all confusion counts.
 
 ## Windows / VS Code
